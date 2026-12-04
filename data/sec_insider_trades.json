@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "NBBK",
+    "company_name": "NB Bancorp, Inc.",
+    "insider_name": "Campanelli Joseph P",
+    "insider_title": "President & CEO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-04",
+    "shares": 5000,
+    "price": 20.72,
+    "value": 103600,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1979330/000110465926134740/0001104659-26-134740-index.htm"
+  },
+  {
     "ticker": "CWBC",
     "company_name": "Community West Bancshares",
     "insider_name": "Bartlein Robert",
