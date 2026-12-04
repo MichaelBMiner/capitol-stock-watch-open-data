@@ -14,6 +14,48 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "CWBC",
+    "company_name": "Community West Bancshares",
+    "insider_name": "Bartlein Robert",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-04",
+    "shares": 1000,
+    "price": 23.4,
+    "value": 23400,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
+  },
+  {
+    "ticker": "CWBC",
+    "company_name": "Community West Bancshares",
+    "insider_name": "Bartlein Robert",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-04",
+    "shares": 2000,
+    "price": 23.3,
+    "value": 46600,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077381/0001628280-26-077381-index.htm"
+  },
+  {
+    "ticker": "FCCO",
+    "company_name": "FIRST COMMUNITY CORP /SC/",
+    "insider_name": "Berry Shell Knox",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-04",
+    "shares": 658,
+    "price": 30.93,
+    "value": 20352,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2158104/000093278126000057/0000932781-26-000057-index.htm"
+  },
+  {
     "ticker": "BZUN",
     "company_name": "Baozun Inc.",
     "insider_name": "Qiu Wenbin",
