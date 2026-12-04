@@ -1,442 +1,442 @@
 {
   "NVDA": {
     "ticker": "NVDA",
-    "spotPrice": 137.355,
+    "spotPrice": 139.22,
     "callWall": 160,
     "putWall": 80,
-    "gammaFlip": 37.5,
+    "gammaFlip": 105.5,
     "regime": "negative",
-    "totalNetGex": -196265365,
+    "totalNetGex": -250151572,
     "contractsCount": 718,
-    "updatedAt": 1796399997259
+    "updatedAt": 1796412943270
   },
   "TSLA": {
     "ticker": "TSLA",
-    "spotPrice": 411.45,
+    "spotPrice": 411.4,
     "callWall": 450,
     "putWall": 140,
     "gammaFlip": 65,
     "regime": "positive",
-    "totalNetGex": 134245502,
+    "totalNetGex": 101041378,
     "contractsCount": 694,
-    "updatedAt": 1796399997706
+    "updatedAt": 1796412943634
   },
   "AAPL": {
     "ticker": "AAPL",
-    "spotPrice": 347.11,
+    "spotPrice": 345.96,
     "callWall": 370,
     "putWall": 180,
-    "gammaFlip": 115,
+    "gammaFlip": 127.5,
     "regime": "negative",
-    "totalNetGex": -90666360,
+    "totalNetGex": -194494037,
     "contractsCount": 391,
-    "updatedAt": 1796399998049
+    "updatedAt": 1796412943957
   },
   "MSFT": {
     "ticker": "MSFT",
-    "spotPrice": 451.84,
+    "spotPrice": 450.595,
     "callWall": 500,
     "putWall": 430,
-    "gammaFlip": 295,
+    "gammaFlip": 327.5,
     "regime": "negative",
-    "totalNetGex": -295359482,
+    "totalNetGex": -319069086,
     "contractsCount": 501,
-    "updatedAt": 1796399998393
+    "updatedAt": 1796412944323
   },
   "PLTR": {
     "ticker": "PLTR",
-    "spotPrice": 178.765,
+    "spotPrice": 179.325,
     "callWall": 190,
     "putWall": 140,
-    "gammaFlip": 14,
+    "gammaFlip": 38.5,
     "regime": "positive",
-    "totalNetGex": 119059100,
+    "totalNetGex": 109743493,
     "contractsCount": 612,
-    "updatedAt": 1796399998725
+    "updatedAt": 1796412944670
   },
   "AMZN": {
     "ticker": "AMZN",
-    "spotPrice": 252.805,
+    "spotPrice": 255.2375,
     "callWall": 270,
     "putWall": 250,
     "gammaFlip": 152.5,
-    "regime": "negative",
-    "totalNetGex": -4646741,
+    "regime": "positive",
+    "totalNetGex": 85557971,
     "contractsCount": 320,
-    "updatedAt": 1796399999072
+    "updatedAt": 1796412944999
   },
   "META": {
     "ticker": "META",
-    "spotPrice": 630.435,
+    "spotPrice": 627.7557,
     "callWall": 680,
     "putWall": 600,
     "gammaFlip": 275,
     "regime": "positive",
-    "totalNetGex": 90194494,
+    "totalNetGex": 58656124,
     "contractsCount": 776,
-    "updatedAt": 1796399999486
+    "updatedAt": 1796412945355
   },
   "AMD": {
     "ticker": "AMD",
-    "spotPrice": 442.61,
+    "spotPrice": 453.57,
     "callWall": 500,
     "putWall": 210,
     "gammaFlip": 75,
-    "regime": "positive",
-    "totalNetGex": 1811644,
+    "regime": "negative",
+    "totalNetGex": -42473215,
     "contractsCount": 1024,
-    "updatedAt": 1796399999888
+    "updatedAt": 1796412945768
   },
   "COIN": {
     "ticker": "COIN",
-    "spotPrice": 92.91,
+    "spotPrice": 92.34,
     "callWall": 140,
     "putWall": 80,
     "gammaFlip": 12.5,
     "regime": "negative",
-    "totalNetGex": -14635616,
+    "totalNetGex": -19119616,
     "contractsCount": 652,
-    "updatedAt": 1796400001569
+    "updatedAt": 1796412946126
   },
   "LMT": {
     "ticker": "LMT",
-    "spotPrice": 623.54,
+    "spotPrice": 624.03,
     "callWall": 630,
     "putWall": 540,
     "gammaFlip": 225,
     "regime": "positive",
-    "totalNetGex": 31212815,
+    "totalNetGex": 36457835,
     "contractsCount": 417,
-    "updatedAt": 1796400002032
+    "updatedAt": 1796412946482
   },
   "RIG": {
     "ticker": "RIG",
-    "spotPrice": 4.855,
+    "spotPrice": 4.885,
     "callWall": 10,
     "putWall": 5.5,
     "gammaFlip": 0.75,
     "regime": "negative",
-    "totalNetGex": -123988,
+    "totalNetGex": -98862,
     "contractsCount": 126,
-    "updatedAt": 1796400002424
+    "updatedAt": 1796412946792
   },
   "DUOL": {
     "ticker": "DUOL",
-    "spotPrice": 165.18,
+    "spotPrice": 161.1,
     "callWall": 200,
     "putWall": 100,
     "gammaFlip": 121.5,
     "regime": "positive",
-    "totalNetGex": 1249869,
+    "totalNetGex": 1329017,
     "contractsCount": 261,
-    "updatedAt": 1796400002765
+    "updatedAt": 1796412947121
   },
   "GOOGL": {
     "ticker": "GOOGL",
-    "spotPrice": 286.47,
+    "spotPrice": 285.75,
     "callWall": 350,
     "putWall": 280,
     "gammaFlip": 120,
     "regime": "positive",
-    "totalNetGex": 89880587,
+    "totalNetGex": 110351044,
     "contractsCount": 441,
-    "updatedAt": 1796400003131
+    "updatedAt": 1796412947454
   },
   "SPY": {
     "ticker": "SPY",
-    "spotPrice": 729.845,
+    "spotPrice": 729.41,
     "callWall": 750,
     "putWall": 685,
-    "gammaFlip": 500.5,
+    "gammaFlip": 502.5,
     "regime": "negative",
-    "totalNetGex": -5183756091,
+    "totalNetGex": -6096523681,
     "contractsCount": 1041,
-    "updatedAt": 1796400003544
+    "updatedAt": 1796412947969
   },
   "QQQ": {
     "ticker": "QQQ",
-    "spotPrice": 655.04,
+    "spotPrice": 657.21,
     "callWall": 670,
     "putWall": 650,
-    "gammaFlip": 407.5,
+    "gammaFlip": 603.5,
     "regime": "negative",
-    "totalNetGex": -2137329462,
+    "totalNetGex": -1889169306,
     "contractsCount": 1050,
-    "updatedAt": 1796400003925
+    "updatedAt": 1796412948517
   },
   "IWM": {
     "ticker": "IWM",
-    "spotPrice": 276.88,
+    "spotPrice": 276.125,
     "callWall": 280,
     "putWall": 254,
     "gammaFlip": 197.5,
     "regime": "positive",
-    "totalNetGex": 261618579,
+    "totalNetGex": 89856801,
     "contractsCount": 408,
-    "updatedAt": 1796400004287
+    "updatedAt": 1796412948866
   },
   "SMCI": {
     "ticker": "SMCI",
-    "spotPrice": 24.135,
+    "spotPrice": 24.7799,
     "callWall": 30,
     "putWall": 25,
     "gammaFlip": 3.5,
     "regime": "positive",
-    "totalNetGex": 8582089,
+    "totalNetGex": 8744652,
     "contractsCount": 596,
-    "updatedAt": 1796400004721
+    "updatedAt": 1796412949218
   },
   "CRWD": {
     "ticker": "CRWD",
-    "spotPrice": 267.5,
+    "spotPrice": 266.3125,
     "callWall": 250,
     "putWall": 205,
     "gammaFlip": 28.13,
     "regime": "positive",
-    "totalNetGex": 49779862,
+    "totalNetGex": 51269304,
     "contractsCount": 709,
-    "updatedAt": 1796400005152
+    "updatedAt": 1796412949583
   },
   "ARM": {
     "ticker": "ARM",
-    "spotPrice": 160.235,
+    "spotPrice": 162.93,
     "callWall": 115,
     "putWall": 110,
-    "gammaFlip": 43.75,
+    "gammaFlip": 114,
     "regime": "negative",
-    "totalNetGex": -12713596,
+    "totalNetGex": -12594567,
     "contractsCount": 550,
-    "updatedAt": 1796400005564
+    "updatedAt": 1796412949979
   },
   "BA": {
     "ticker": "BA",
-    "spotPrice": 173.595,
+    "spotPrice": 170.655,
     "callWall": 300,
     "putWall": 155,
-    "gammaFlip": 72.5,
-    "regime": "positive",
-    "totalNetGex": 39113499,
+    "gammaFlip": 67.5,
+    "regime": "negative",
+    "totalNetGex": -5203218,
     "contractsCount": 324,
-    "updatedAt": 1796400005895
+    "updatedAt": 1796412950338
   },
   "JPM": {
     "ticker": "JPM",
-    "spotPrice": 319.0675,
+    "spotPrice": 319.08,
     "callWall": 340,
     "putWall": 320,
     "gammaFlip": 112.5,
     "regime": "negative",
-    "totalNetGex": -77011838,
+    "totalNetGex": -80279534,
     "contractsCount": 388,
-    "updatedAt": 1796400006302
+    "updatedAt": 1796412950664
   },
   "DIS": {
     "ticker": "DIS",
-    "spotPrice": 130.625,
+    "spotPrice": 129.67,
     "callWall": 120,
     "putWall": 100,
     "gammaFlip": 47.5,
     "regime": "positive",
-    "totalNetGex": 36080842,
+    "totalNetGex": 33883479,
     "contractsCount": 308,
-    "updatedAt": 1796400006647
+    "updatedAt": 1796412951014
   },
   "V": {
     "ticker": "V",
-    "spotPrice": 433.88,
+    "spotPrice": 431.05,
     "callWall": 470,
     "putWall": 380,
-    "gammaFlip": 132.5,
+    "gammaFlip": 262.5,
     "regime": "positive",
-    "totalNetGex": 138770942,
+    "totalNetGex": 138263136,
     "contractsCount": 443,
-    "updatedAt": 1796400007052
+    "updatedAt": 1796412951400
   },
   "WMT": {
     "ticker": "WMT",
-    "spotPrice": 128.005,
+    "spotPrice": 126.7,
     "callWall": 140,
     "putWall": 110,
-    "gammaFlip": 43.75,
-    "regime": "positive",
-    "totalNetGex": 9569631,
+    "gammaFlip": 46.25,
+    "regime": "negative",
+    "totalNetGex": -23826857,
     "contractsCount": 394,
-    "updatedAt": 1796400007398
+    "updatedAt": 1796412951748
   },
   "UNH": {
     "ticker": "UNH",
-    "spotPrice": 366.4501,
+    "spotPrice": 363.47,
     "callWall": 410,
     "putWall": 360,
     "gammaFlip": 182.5,
     "regime": "positive",
-    "totalNetGex": 51504452,
+    "totalNetGex": 35336143,
     "contractsCount": 538,
-    "updatedAt": 1796400007759
+    "updatedAt": 1796412952114
   },
   "XOM": {
     "ticker": "XOM",
-    "spotPrice": 162.175,
+    "spotPrice": 162.02,
     "callWall": 190,
     "putWall": 145,
     "gammaFlip": 52.5,
     "regime": "positive",
-    "totalNetGex": 40561296,
+    "totalNetGex": 26876841,
     "contractsCount": 239,
-    "updatedAt": 1796400008078
+    "updatedAt": 1796412952445
   },
   "CVX": {
     "ticker": "CVX",
-    "spotPrice": 211.41,
+    "spotPrice": 212.395,
     "callWall": 230,
     "putWall": 200,
     "gammaFlip": 82.5,
     "regime": "negative",
-    "totalNetGex": -520533,
+    "totalNetGex": -9292027,
     "contractsCount": 237,
-    "updatedAt": 1796400008466
+    "updatedAt": 1796412952760
   },
   "PANW": {
     "ticker": "PANW",
-    "spotPrice": 465.61,
+    "spotPrice": 463.47,
     "callWall": 500,
     "putWall": 310,
     "gammaFlip": 7.5,
     "regime": "positive",
-    "totalNetGex": 80203629,
+    "totalNetGex": 74672314,
     "contractsCount": 712,
-    "updatedAt": 1796400008840
+    "updatedAt": 1796412953152
   },
   "SOFI": {
     "ticker": "SOFI",
-    "spotPrice": 13.045,
+    "spotPrice": 13.03,
     "callWall": 15,
     "putWall": 12,
     "gammaFlip": 4.5,
     "regime": "negative",
-    "totalNetGex": -1202574,
+    "totalNetGex": -2856032,
     "contractsCount": 287,
-    "updatedAt": 1796400009258
+    "updatedAt": 1796412953472
   },
   "HOOD": {
     "ticker": "HOOD",
-    "spotPrice": 70.23,
+    "spotPrice": 70.15,
     "callWall": 75,
     "putWall": 70,
     "gammaFlip": 12.5,
     "regime": "negative",
-    "totalNetGex": -2835054,
+    "totalNetGex": -18113909,
     "contractsCount": 626,
-    "updatedAt": 1796400009659
+    "updatedAt": 1796412953855
   },
   "MARA": {
     "ticker": "MARA",
-    "spotPrice": 5.355,
+    "spotPrice": 5.315,
     "callWall": 6,
     "putWall": 5.5,
-    "gammaFlip": 1.5,
+    "gammaFlip": 2.5,
     "regime": "positive",
-    "totalNetGex": 1337522,
+    "totalNetGex": 557041,
     "contractsCount": 218,
-    "updatedAt": 1796400010014
+    "updatedAt": 1796412954179
   },
   "RIOT": {
     "ticker": "RIOT",
-    "spotPrice": 18.79,
+    "spotPrice": 19.055,
     "callWall": 20,
     "putWall": 10,
     "gammaFlip": 2.5,
     "regime": "positive",
-    "totalNetGex": 22378707,
+    "totalNetGex": 31763175,
     "contractsCount": 337,
-    "updatedAt": 1796400010481
+    "updatedAt": 1796412954543
   },
   "MSTR": {
     "ticker": "MSTR",
-    "spotPrice": 66.2,
+    "spotPrice": 64.55,
     "callWall": 80,
     "putWall": 70,
-    "gammaFlip": 68.5,
+    "gammaFlip": 74.5,
     "regime": "negative",
-    "totalNetGex": -28990289,
+    "totalNetGex": -37496569,
     "contractsCount": 738,
-    "updatedAt": 1796400010858
+    "updatedAt": 1796412954912
   },
   "CRM": {
     "ticker": "CRM",
-    "spotPrice": 187.11,
+    "spotPrice": 181.72,
     "callWall": 250,
     "putWall": 170,
-    "gammaFlip": 181.25,
+    "gammaFlip": 132.5,
     "regime": "negative",
-    "totalNetGex": -8866798,
+    "totalNetGex": -10159021,
     "contractsCount": 410,
-    "updatedAt": 1796400011199
+    "updatedAt": 1796412955261
   },
   "ORCL": {
     "ticker": "ORCL",
-    "spotPrice": 98.75,
+    "spotPrice": 98.07,
     "callWall": 150,
     "putWall": 90,
-    "gammaFlip": 80.5,
+    "gammaFlip": 75.5,
     "regime": "negative",
-    "totalNetGex": -46408601,
+    "totalNetGex": -42805942,
     "contractsCount": 666,
-    "updatedAt": 1796400011528
+    "updatedAt": 1796412955590
   },
   "NFLX": {
     "ticker": "NFLX",
-    "spotPrice": 59.455,
+    "spotPrice": 58.815,
     "callWall": 70,
     "putWall": 60,
     "gammaFlip": 1.25,
     "regime": "negative",
-    "totalNetGex": -2700532,
+    "totalNetGex": -12475268,
     "contractsCount": 952,
-    "updatedAt": 1796400012028
+    "updatedAt": 1796412956006
   },
   "AVGO": {
     "ticker": "AVGO",
-    "spotPrice": 314.24,
+    "spotPrice": 317.86,
     "callWall": 360,
     "putWall": 310,
-    "gammaFlip": 67,
+    "gammaFlip": 69,
     "regime": "negative",
-    "totalNetGex": -75517201,
+    "totalNetGex": -73763872,
     "contractsCount": 908,
-    "updatedAt": 1796400012575
+    "updatedAt": 1796412956405
   },
   "COST": {
     "ticker": "COST",
-    "spotPrice": 1113.78,
+    "spotPrice": 1102.63,
     "callWall": 1170,
     "putWall": 510,
     "gammaFlip": 415,
     "regime": "positive",
-    "totalNetGex": 124349315,
+    "totalNetGex": 81301080,
     "contractsCount": 955,
-    "updatedAt": 1796400013061
+    "updatedAt": 1796412956786
   },
   "CAT": {
     "ticker": "CAT",
-    "spotPrice": 590.505,
+    "spotPrice": 592.0437,
     "callWall": 600,
     "putWall": 460,
     "gammaFlip": 275,
-    "regime": "negative",
-    "totalNetGex": -1051814,
+    "regime": "positive",
+    "totalNetGex": 15507,
     "contractsCount": 754,
-    "updatedAt": 1796400013515
+    "updatedAt": 1796412957156
   },
   "GS": {
     "ticker": "GS",
-    "spotPrice": 823.85,
+    "spotPrice": 823.6901,
     "callWall": 850,
     "putWall": 750,
     "gammaFlip": 245,
     "regime": "negative",
-    "totalNetGex": -54470086,
+    "totalNetGex": -62775934,
     "contractsCount": 1040,
-    "updatedAt": 1796400013962
+    "updatedAt": 1796412957552
   }
 }
