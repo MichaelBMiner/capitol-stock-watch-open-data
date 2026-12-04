@@ -1,0 +1,61 @@
+{
+  "filer": {
+    "id": "house_teresa_legerfernandez",
+    "full_name": "Teresa Leger Fernandez",
+    "branch": "congress",
+    "chamber": "house",
+    "party": "D",
+    "state": "NM",
+    "agency": null,
+    "level": null,
+    "office": "U.S. Representative \u00b7 NM-03",
+    "photo_url": "https://unitedstates.github.io/images/congress/225x275/L000273.jpg",
+    "net_worth_min": 800000,
+    "net_worth_max": 2200000,
+    "net_worth_mid": 1500000,
+    "net_worth_tier": "Moderate (<$2M)",
+    "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
+    "net_worth_rank": 447
+  },
+  "trades": [
+    {
+      "id": "house_20011775_t0",
+      "filing_id": "house_20011775",
+      "filer_id": "house_teresa_legerfernandez",
+      "source_id": "house_clerk",
+      "transaction_date": "2021-01-20",
+      "notification_date": "2021-02-06",
+      "filing_date": "2022-12-07",
+      "owner": null,
+      "ticker": "GBDC",
+      "asset_name": "Golub Capital BDC, Inc.",
+      "asset_type": "ST",
+      "transaction_type": "Sale (Full)",
+      "amount_range_low": 15001,
+      "amount_range_high": 50000,
+      "amount_range_label": "$15,001 - $50,000",
+      "comment": "GDBDC Global Capital sold - amount stayed in retirement account",
+      "is_late": 1,
+      "days_to_file": 686,
+      "ingested_at": "2026-04-17 08:16:31",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20011775.pdf",
+      "filing_type": "PTR",
+      "ret_since": -17.04311998378558,
+      "excess_since": -118.09810647429842,
+      "ret_30d": 0.9582501479304908,
+      "ret_1y": 5.749487832492749,
+      "window_advantage": {
+        "hidden_gain_pct": 8.08,
+        "public_gain_pct": 7.3,
+        "total_gain_pct": 14.78,
+        "p_trade": 14.61,
+        "p_file": 13.43,
+        "p_current": 12.45,
+        "lag_days": 686,
+        "verdict": "dump_avoided"
+      }
+    }
+  ]
+}

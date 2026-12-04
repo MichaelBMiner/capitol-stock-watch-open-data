@@ -1,0 +1,74 @@
+{
+  "filer": {
+    "id": "house_samt_liccardo",
+    "full_name": "Sam T. Liccardo",
+    "branch": "congress",
+    "chamber": "house",
+    "party": "D",
+    "state": "CA",
+    "agency": null,
+    "level": null,
+    "office": "U.S. Representative \u00b7 CA-16",
+    "photo_url": "https://unitedstates.github.io/images/congress/225x275/L000607.jpg",
+    "net_worth_min": 800000,
+    "net_worth_max": 2200000,
+    "net_worth_mid": 1500000,
+    "net_worth_tier": "Moderate (<$2M)",
+    "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
+    "net_worth_rank": 444
+  },
+  "trades": [
+    {
+      "id": "house_20034736_g0",
+      "filing_id": "house_20034736",
+      "filer_id": "house_samt_liccardo",
+      "source_id": "house_clerk",
+      "transaction_date": "2026-07-21",
+      "notification_date": "2026-07-22",
+      "filing_date": "2026-07-27",
+      "owner": null,
+      "ticker": "NVDA",
+      "asset_name": "NVIDIA Corporation - Common Stock",
+      "asset_type": "ST",
+      "transaction_type": "Sale (Partial)",
+      "amount_range_low": 15001,
+      "amount_range_high": 50000,
+      "amount_range_label": "$15,001 - $50,000",
+      "comment": "100 shares",
+      "is_late": 0,
+      "days_to_file": 6,
+      "ingested_at": "2026-07-27 17:00:08",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf",
+      "filing_type": "PTR",
+      "ret_since": 7.998457411385256,
+      "excess_since": 4.851241546878272,
+      "ret_30d": 4.611902709739899,
+      "ret_1y": null,
+      "window_advantage": {
+        "hidden_gain_pct": 5.2,
+        "public_gain_pct": 29.24,
+        "total_gain_pct": 32.92,
+        "p_trade": 207.29,
+        "p_file": 196.51,
+        "p_current": 139.06,
+        "lag_days": 6,
+        "verdict": "dump_avoided"
+      }
+    }
+  ],
+  "oversight": {
+    "committees": [
+      {
+        "code": "HSBA",
+        "name": "House Committee on Financial Services"
+      }
+    ],
+    "trades": 1,
+    "linked": 0,
+    "linkedPct": 0,
+    "expectedPct": 17.9,
+    "topLinked": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "filer": {
+    "id": "house_ilhan_omar",
+    "full_name": "Ilhan Omar",
+    "branch": "congress",
+    "chamber": "house",
+    "party": "D",
+    "state": "MN",
+    "agency": null,
+    "level": null,
+    "office": "U.S. Representative · MN-05",
+    "photo_url": "https://unitedstates.github.io/images/congress/225x275/O000173.jpg",
+    "trade_count": 0,
+    "purchases": 0,
+    "sales": 0,
+    "late_filings": 0,
+    "est_volume": 0,
+    "win_rate": 0,
+    "avg_return": 0,
+    "net_worth_min": 600000,
+    "net_worth_max": 1800000,
+    "net_worth_mid": 1200000,
+    "net_worth_tier": "Moderate (<$2M)",
+    "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
+    "net_worth_rank": 451
+  },
+  "trades": [],
+  "oversight": {
+    "committees": [
+      "House Committee on Budget",
+      "House Committee on Education and the Workforce"
+    ],
+    "linkedTrades": 0,
+    "linkedPct": 0
+  }
+}

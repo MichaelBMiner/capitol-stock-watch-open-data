@@ -1,0 +1,182 @@
+{
+  "filer": {
+    "id": "house_jennifer_mcclellan",
+    "full_name": "Jennifer McClellan",
+    "branch": "congress",
+    "chamber": "house",
+    "party": "D",
+    "state": "VA",
+    "agency": null,
+    "level": null,
+    "office": "U.S. Representative \u00b7 VA-04",
+    "photo_url": "https://unitedstates.github.io/images/congress/225x275/M001227.jpg",
+    "net_worth_min": 1500000,
+    "net_worth_max": 4000000,
+    "net_worth_mid": 2750000,
+    "net_worth_tier": "Affluent ($2M-$10M)",
+    "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
+    "net_worth_rank": 333
+  },
+  "trades": [
+    {
+      "id": "house_20036883_g0",
+      "filing_id": "house_20036883",
+      "filer_id": "house_jennifer_mcclellan",
+      "source_id": "house_clerk",
+      "transaction_date": "2026-11-19",
+      "notification_date": "2026-11-19",
+      "filing_date": "2026-11-20",
+      "owner": null,
+      "ticker": "VZ",
+      "asset_name": "Verizon Communications Inc. Common Stock",
+      "asset_type": "ST",
+      "transaction_type": "Sale (partial)",
+      "amount_range_low": 50001,
+      "amount_range_high": 100000,
+      "amount_range_label": "$50,001 - $100,000",
+      "comment": "Subholding: Fidelity Investment Account",
+      "is_late": 0,
+      "days_to_file": 1,
+      "ingested_at": "2026-11-23 17:00:36",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf",
+      "filing_type": "PTR",
+      "ret_since": null,
+      "excess_since": null,
+      "ret_30d": null,
+      "ret_1y": null,
+      "window_advantage": {
+        "hidden_gain_pct": -1.62,
+        "public_gain_pct": -5.06,
+        "total_gain_pct": -6.76,
+        "p_trade": 45.74,
+        "p_file": 46.48,
+        "p_current": 48.83,
+        "lag_days": 1,
+        "verdict": "neutral"
+      }
+    },
+    {
+      "id": "house_20034311_g0",
+      "filing_id": "house_20034311",
+      "filer_id": "house_jennifer_mcclellan",
+      "source_id": "house_clerk",
+      "transaction_date": "2026-04-07",
+      "notification_date": "2026-04-07",
+      "filing_date": "2026-04-16",
+      "owner": null,
+      "ticker": "VZ",
+      "asset_name": "Verizon Communications Inc. Common Stock",
+      "asset_type": "ST",
+      "transaction_type": "Sale (Partial)",
+      "amount_range_low": 100001,
+      "amount_range_high": 250000,
+      "amount_range_label": "$100,001 - $250,000",
+      "comment": null,
+      "is_late": 0,
+      "days_to_file": 9,
+      "ingested_at": "2026-05-31 12:41:23",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034311.pdf",
+      "filing_type": "PTR",
+      "ret_since": -10.263057982850496,
+      "excess_since": -27.34537517457767,
+      "ret_30d": -3.1468507052835597,
+      "ret_1y": null,
+      "window_advantage": {
+        "hidden_gain_pct": 3.78,
+        "public_gain_pct": -4.38,
+        "total_gain_pct": -0.43,
+        "p_trade": 48.62,
+        "p_file": 46.78,
+        "p_current": 48.83,
+        "lag_days": 9,
+        "verdict": "dump_avoided"
+      }
+    },
+    {
+      "id": "house_20022895_t0",
+      "filing_id": "house_20022895",
+      "filer_id": "house_jennifer_mcclellan",
+      "source_id": "house_clerk",
+      "transaction_date": "2023-05-04",
+      "notification_date": "2023-05-04",
+      "filing_date": "2023-06-01",
+      "owner": null,
+      "ticker": "VZ",
+      "asset_name": "Verizon Communications Inc.",
+      "asset_type": "ST",
+      "transaction_type": "Sale (Partial)",
+      "amount_range_low": 50001,
+      "amount_range_high": 100000,
+      "amount_range_label": "$50,001 - $100,000",
+      "comment": null,
+      "is_late": 0,
+      "days_to_file": 28,
+      "ingested_at": "2026-04-17 08:16:30",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022895.pdf",
+      "filing_type": "PTR",
+      "ret_since": 16.814195535976733,
+      "excess_since": -73.69996233616175,
+      "ret_30d": -7.7376158171755955,
+      "ret_1y": 4.1231619235389605,
+      "window_advantage": {
+        "hidden_gain_pct": 4.36,
+        "public_gain_pct": -36.7,
+        "total_gain_pct": -30.74,
+        "p_trade": 37.35,
+        "p_file": 35.72,
+        "p_current": 48.83,
+        "lag_days": 28,
+        "verdict": "dump_avoided"
+      }
+    }
+  ],
+  "oversight": {
+    "committees": [
+      {
+        "code": "HSIF",
+        "name": "House Committee on Energy and Commerce"
+      }
+    ],
+    "trades": 1,
+    "linked": 1,
+    "linkedPct": 100,
+    "expectedPct": 38.3,
+    "topLinked": [
+      {
+        "ticker": "VZ",
+        "trades": 1,
+        "bills": [
+          {
+            "label": "H.R. 46",
+            "title": "Rural Broadband Window of Opportunity Act",
+            "committees": [
+              "HSIF"
+            ]
+          },
+          {
+            "label": "H.R. 278",
+            "title": "BROADBAND Leadership Act",
+            "committees": [
+              "HSIF"
+            ]
+          },
+          {
+            "label": "H.R. 633",
+            "title": "TAKE IT DOWN Act",
+            "committees": [
+              "HSIF"
+            ]
+          }
+        ],
+        "spend": 12280000,
+        "spendYear": 2025
+      }
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "filer": {
+    "id": "house_keithalan_self",
+    "full_name": "Keith Alan Self",
+    "branch": "congress",
+    "chamber": "house",
+    "party": "R",
+    "state": "TX",
+    "agency": null,
+    "level": null,
+    "office": "U.S. Representative \u00b7 TX-03",
+    "photo_url": "https://unitedstates.github.io/images/congress/225x275/S001224.jpg",
+    "net_worth_min": 800000,
+    "net_worth_max": 2200000,
+    "net_worth_mid": 1500000,
+    "net_worth_tier": "Moderate (<$2M)",
+    "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
+    "net_worth_rank": 385
+  },
+  "trades": [
+    {
+      "id": "house_9116197_g0",
+      "filing_id": "house_9116197",
+      "filer_id": "house_keithalan_self",
+      "source_id": "house_clerk",
+      "transaction_date": "2025-01-10",
+      "notification_date": "2025-01-10",
+      "filing_date": "2026-06-30",
+      "owner": "SP",
+      "ticker": "T",
+      "asset_name": "AT&T Inc",
+      "asset_type": null,
+      "transaction_type": "Sale (Full)",
+      "amount_range_low": 1001,
+      "amount_range_high": 15000,
+      "amount_range_label": "$1,001 - $15,000",
+      "comment": null,
+      "is_late": 1,
+      "days_to_file": 536,
+      "ingested_at": "2026-07-02 08:32:15",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116197.pdf",
+      "filing_type": "PTR",
+      "ret_since": 5.278923569490759,
+      "excess_since": -27.68288973898929,
+      "ret_30d": 14.615029959618555,
+      "ret_1y": 9.451356323581644,
+      "window_advantage": {
+        "hidden_gain_pct": 4.56,
+        "public_gain_pct": -12.71,
+        "total_gain_pct": -7.56,
+        "p_trade": 21.69,
+        "p_file": 20.7,
+        "p_current": 23.33,
+        "lag_days": 536,
+        "verdict": "dump_avoided"
+      }
+    },
+    {
+      "id": "house_9116197_g1",
+      "filing_id": "house_9116197",
+      "filer_id": "house_keithalan_self",
+      "source_id": "house_clerk",
+      "transaction_date": "2025-01-10",
+      "notification_date": "2025-01-10",
+      "filing_date": "2026-06-30",
+      "owner": "SP",
+      "ticker": "GPC",
+      "asset_name": "Genuine Parts Co",
+      "asset_type": null,
+      "transaction_type": "Purchase",
+      "amount_range_low": 1001,
+      "amount_range_high": 15000,
+      "amount_range_label": "$1,001 - $15,000",
+      "comment": null,
+      "is_late": 1,
+      "days_to_file": 536,
+      "ingested_at": "2026-07-02 08:32:15",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116197.pdf",
+      "filing_type": "PTR",
+      "ret_since": 11.599509654596634,
+      "excess_since": -21.362303653883412,
+      "ret_30d": 2.18272685649472,
+      "ret_1y": 11.47442207881281,
+      "window_advantage": {
+        "hidden_gain_pct": 1.79,
+        "public_gain_pct": 5.62,
+        "total_gain_pct": 7.51,
+        "p_trade": 115.91,
+        "p_file": 117.98,
+        "p_current": 124.61,
+        "lag_days": 536,
+        "verdict": "retail_runway"
+      }
+    },
+    {
+      "id": "house_9116197_g2",
+      "filing_id": "house_9116197",
+      "filer_id": "house_keithalan_self",
+      "source_id": "house_clerk",
+      "transaction_date": "2025-01-10",
+      "notification_date": "2025-01-10",
+      "filing_date": "2026-06-30",
+      "owner": "SP",
+      "ticker": "MRK",
+      "asset_name": "Merck & Co, Inc",
+      "asset_type": null,
+      "transaction_type": "Sale (Full)",
+      "amount_range_low": 1001,
+      "amount_range_high": 15000,
+      "amount_range_label": "$1,001 - $15,000",
+      "comment": null,
+      "is_late": 1,
+      "days_to_file": 536,
+      "ingested_at": "2026-07-02 08:32:15",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116197.pdf",
+      "filing_type": "PTR",
+      "ret_since": 46.29722614432462,
+      "excess_since": 13.335412835844572,
+      "ret_30d": -12.947101737149715,
+      "ret_1y": 10.015115809981108,
+      "window_advantage": {
+        "hidden_gain_pct": -29.47,
+        "public_gain_pct": -13.48,
+        "total_gain_pct": -46.92,
+        "p_trade": 99.25,
+        "p_file": 128.5,
+        "p_current": 145.82,
+        "lag_days": 536,
+        "verdict": "neutral"
+      }
+    },
+    {
+      "id": "house_9116197_g3",
+      "filing_id": "house_9116197",
+      "filer_id": "house_keithalan_self",
+      "source_id": "house_clerk",
+      "transaction_date": "2025-01-10",
+      "notification_date": "2025-01-10",
+      "filing_date": "2026-06-30",
+      "owner": "SP",
+      "ticker": "NVDA",
+      "asset_name": "NVIDIA Corp",
+      "asset_type": null,
+      "transaction_type": "Purchase",
+      "amount_range_low": 1001,
+      "amount_range_high": 15000,
+      "amount_range_label": "$1,001 - $15,000",
+      "comment": null,
+      "is_late": 1,
+      "days_to_file": 536,
+      "ingested_at": "2026-07-02 08:32:15",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116197.pdf",
+      "filing_type": "PTR",
+      "ret_since": 64.71929150539833,
+      "excess_since": 31.757478196918285,
+      "ret_30d": -1.7217248729594417,
+      "ret_1y": 36.07534210740813,
+      "window_advantage": {
+        "hidden_gain_pct": 47.22,
+        "public_gain_pct": -30.5,
+        "total_gain_pct": 2.32,
+        "p_trade": 135.91,
+        "p_file": 200.09,
+        "p_current": 139.06,
+        "lag_days": 536,
+        "verdict": "front_loaded"
+      }
+    },
+    {
+      "id": "house_9116197_g4",
+      "filing_id": "house_9116197",
+      "filer_id": "house_keithalan_self",
+      "source_id": "house_clerk",
+      "transaction_date": "2025-01-10",
+      "notification_date": "2025-01-10",
+      "filing_date": "2026-06-30",
+      "owner": "SP",
+      "ticker": "PEP",
+      "asset_name": "Pepsico INC",
+      "asset_type": null,
+      "transaction_type": "Purchase",
+      "amount_range_low": 1001,
+      "amount_range_high": 15000,
+      "amount_range_label": "$1,001 - $15,000",
+      "comment": null,
+      "is_late": 1,
+      "days_to_file": 536,
+      "ingested_at": "2026-07-02 08:32:15",
+      "row_index": null,
+      "notification_received_over_30d": null,
+      "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116197.pdf",
+      "filing_type": "PTR",
+      "ret_since": -10.424847735705448,
+      "excess_since": -43.386661044185495,
+      "ret_30d": 1.1988269217500325,
+      "ret_1y": -0.8973631413165626,
+      "window_advantage": {
+        "hidden_gain_pct": -5.08,
+        "public_gain_pct": 3.32,
+        "total_gain_pct": -1.92,
+        "p_trade": 142.64,
+        "p_file": 135.4,
+        "p_current": 139.9,
+        "lag_days": 536,
+        "verdict": "neutral"
+      }
+    }
+  ],
+  "oversight": {
+    "committees": [
+      {
+        "code": "HSFA",
+        "name": "House Committee on Foreign Affairs"
+      },
+      {
+        "code": "HSSY",
+        "name": "House Committee on Science, Space, and Technology"
+      },
+      {
+        "code": "HSVR",
+        "name": "House Committee on Veterans' Affairs"
+      }
+    ],
+    "trades": 5,
+    "linked": 3,
+    "linkedPct": 60,
+    "expectedPct": 25.3,
+    "topLinked": [
+      {
+        "ticker": "T",
+        "trades": 1,
+        "bills": [
+          {
+            "label": "H.R. 3559",
+            "title": "FAA Research and Development Act of 2023",
+            "committees": [
+              "HSPW",
+              "HSSY"
+            ]
+          },
+          {
+            "label": "H.R. 4851",
+            "title": "9\u20138\u20138 Implementation Act of 2023",
+            "committees": [
+              "HSAS",
+              "HSGO",
+              "HSIF",
+              "HSVR",
+              "HSWM"
+            ]
+          },
+          {
+            "label": "H.R. 8466",
+            "title": "Affordable Connectivity Program Improvement and Extension Act of 2024",
+            "committees": [
+              "HSBA",
+              "HSFA",
+              "HSGO",
+              "HSIF",
+              "HSII",
+              "HSJU",
+              "HSPW",
+              "HSSY"
+            ]
+          }
+        ],
+        "spend": 10350000,
+        "spendYear": 2025
+      },
+      {
+        "ticker": "MRK",
+        "trades": 1,
+        "bills": [
+          {
+            "label": "H.R. 3746",
+            "title": "Fiscal Responsibility Act of 2023",
+            "committees": [
+              "HSAG",
+              "HSAP",
+              "HSBA",
+              "HSBU",
+              "HSED",
+              "HSHM",
+              "HSIF",
+              "HSII",
+              "HSJU",
+              "HSPW",
+              "HSRU",
+              "HSSM",
+              "HSVR",
+              "HSWM"
+            ]
+          }
+        ],
+        "spend": 11040000,
+        "spendYear": 2025
+      },
+      {
+        "ticker": "PEP",
+        "trades": 1,
+        "bills": [
+          {
+            "label": "H.R. 2238",
+            "title": "Break Free From Plastic Pollution Act of 2021",
+            "committees": [
+              "HSFA",
+              "HSIF",
+              "HSPW",
+              "HSWM"
+            ]
+          },
+          {
+            "label": "H.R. 1512",
+            "title": "CLEAN Future Act",
+            "committees": [
+              "HLIG",
+              "HSAS",
+              "HSBA",
+              "HSED",
+              "HSFA",
+              "HSGO",
+              "HSIF",
+              "HSII",
+              "HSPW",
+              "HSSY",
+              "HSWM"
+            ]
+          }
+        ],
+        "spend": 4430000,
+        "spendYear": 2025
+      }
+    ]
+  }
+}
