@@ -504,6 +504,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007386/0001477932-26-007386-index.htm"
   },
   {
+    "ticker": "CIRC",
+    "company_name": "CIRCLE8 GROUP INC",
+    "insider_name": "Murphy Kevin James",
+    "insider_title": "CFO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-02",
+    "filing_date": "2026-12-04",
+    "shares": 30000,
+    "price": 0.45,
+    "value": 13407,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2109855/000121390026126999/0001213900-26-126999-index.htm"
+  },
+  {
     "ticker": "SFUNY",
     "company_name": "Fang Holdings Ltd",
     "insider_name": "Mo Tianquan",
