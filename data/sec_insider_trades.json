@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "NTHI",
+    "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+    "insider_name": "Heshmatpour Amir F",
+    "insider_title": "CEO, President",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-04",
+    "shares": 50720,
+    "price": 2.1,
+    "value": 106608,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1979414/000121390026126988/0001213900-26-126988-index.htm"
+  },
+  {
     "ticker": "LOMA",
     "company_name": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
     "insider_name": "Mindlin Marcos Marcelo",
@@ -432,6 +446,20 @@
     "price": 2.74,
     "value": 165000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007386/0001477932-26-007386-index.htm"
+  },
+  {
+    "ticker": "SFUNY",
+    "company_name": "Fang Holdings Ltd",
+    "insider_name": "Mo Tianquan",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-02",
+    "filing_date": "2026-12-04",
+    "shares": 4608297,
+    "price": 0.61,
+    "value": 2834103,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1513214/000110465926134888/0001104659-26-134888-index.htm"
   },
   {
     "ticker": "JCTC",
