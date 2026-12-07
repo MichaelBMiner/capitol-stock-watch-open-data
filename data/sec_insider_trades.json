@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "CUBI",
+    "company_name": "Customers Bancorp, Inc.",
+    "insider_name": "Sidhu Samvir S.",
+    "insider_title": "CEO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-07",
+    "shares": 5000,
+    "price": 71.97,
+    "value": 359845,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1749894/000174989426000009/0001749894-26-000009-index.htm"
+  },
+  {
     "ticker": "COSM",
     "company_name": "Cosmos Health Inc.",
     "insider_name": "Siokas Grigorios",
@@ -26,6 +40,20 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "MPB",
+    "company_name": "MID PENN BANCORP INC",
+    "insider_name": "Noone John E",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 1000,
+    "price": 32.7,
+    "value": 32700,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1557321/000155732126000008/0001557321-26-000008-index.htm"
   },
   {
     "ticker": "FCPT",
