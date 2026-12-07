@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "YSG",
+    "company_name": "Yatsen Holding Ltd",
+    "insider_name": "Yang Donghao",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 574000,
+    "price": 0.12,
+    "value": 70602,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526488844/0001193125-26-488844-index.htm"
+  },
+  {
     "ticker": "NTHI",
     "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
     "insider_name": "Heshmatpour Amir F",
@@ -82,6 +96,34 @@
     "price": 33.53,
     "value": 33530,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2148306/000162828026077496/0001628280-26-077496-index.htm"
+  },
+  {
+    "ticker": "YSG",
+    "company_name": "Yatsen Holding Ltd",
+    "insider_name": "Yang Donghao",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 574000,
+    "price": 0.12,
+    "value": 71635,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526488844/0001193125-26-488844-index.htm"
+  },
+  {
+    "ticker": "ELTK",
+    "company_name": "ELTEK LTD",
+    "insider_name": "Nissan Yitzhak",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 2200,
+    "price": 5.77,
+    "value": 12688,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1970576/000117891326005539/0001178913-26-005539-index.htm"
   },
   {
     "ticker": "DXYZ",
