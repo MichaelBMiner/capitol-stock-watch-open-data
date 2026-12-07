@@ -42,6 +42,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
   },
   {
+    "ticker": "BPRE",
+    "company_name": "Bluerock Private Real Estate Fund",
+    "insider_name": "Kamfar Ramin",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 90500,
+    "price": 11.74,
+    "value": 1062126,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021490/0001398344-26-021490-index.htm"
+  },
+  {
     "ticker": "SCND",
     "company_name": "SCIENTIFIC INDUSTRIES INC",
     "insider_name": "Moore John A",
@@ -320,6 +334,20 @@
     "price": 33.53,
     "value": 33530,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2148306/000162828026077496/0001628280-26-077496-index.htm"
+  },
+  {
+    "ticker": "BPRE",
+    "company_name": "Bluerock Private Real Estate Fund",
+    "insider_name": "Kamfar Ramin",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 74309,
+    "price": 11.82,
+    "value": 878370,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021490/0001398344-26-021490-index.htm"
   },
   {
     "ticker": "DGICA",
