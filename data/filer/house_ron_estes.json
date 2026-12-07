@@ -145,11 +145,11 @@
       "ret_1y": 6.970473541601752,
       "window_advantage": {
         "hidden_gain_pct": -11.0,
-        "public_gain_pct": -32.1,
-        "total_gain_pct": -46.63,
+        "public_gain_pct": -32.09,
+        "total_gain_pct": -46.62,
         "p_trade": 144.61,
         "p_file": 160.51,
-        "p_current": 212.04,
+        "p_current": 212.02,
         "lag_days": 13,
         "verdict": "neutral"
       }
@@ -184,11 +184,11 @@
       "ret_1y": -31.350922709033096,
       "window_advantage": {
         "hidden_gain_pct": 8.9,
-        "public_gain_pct": -5.36,
-        "total_gain_pct": 4.02,
+        "public_gain_pct": -5.32,
+        "total_gain_pct": 4.06,
         "p_trade": 50.78,
         "p_file": 46.26,
-        "p_current": 48.74,
+        "p_current": 48.72,
         "lag_days": 20,
         "verdict": "dump_avoided"
       }
@@ -427,11 +427,11 @@
       "ret_1y": -25.39326027307231,
       "window_advantage": {
         "hidden_gain_pct": -0.6,
-        "public_gain_pct": -8.18,
-        "total_gain_pct": -8.73,
+        "public_gain_pct": -8.21,
+        "total_gain_pct": -8.76,
         "p_trade": 53.4,
         "p_file": 53.08,
-        "p_current": 48.74,
+        "p_current": 48.72,
         "lag_days": 21,
         "verdict": "neutral"
       }
@@ -505,11 +505,11 @@
       "ret_1y": 26.41135673904273,
       "window_advantage": {
         "hidden_gain_pct": 22.22,
-        "public_gain_pct": 27.53,
-        "total_gain_pct": 55.87,
+        "public_gain_pct": 27.52,
+        "total_gain_pct": 55.85,
         "p_trade": 136.04,
         "p_file": 166.27,
-        "p_current": 212.04,
+        "p_current": 212.02,
         "lag_days": 27,
         "verdict": "retail_runway"
       }
