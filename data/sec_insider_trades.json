@@ -42,6 +42,34 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
   },
   {
+    "ticker": "SCND",
+    "company_name": "SCIENTIFIC INDUSTRIES INC",
+    "insider_name": "Moore John A",
+    "insider_title": "Chairman",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 24342,
+    "price": 0.56,
+    "value": 13632,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1182944/000118294426000010/0001182944-26-000010-index.htm"
+  },
+  {
+    "ticker": "USCB",
+    "company_name": "USCB FINANCIAL HOLDINGS, INC.",
+    "insider_name": "Rodriguez Ramon M.",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 2400,
+    "price": 18.9,
+    "value": 45360,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2137870/000143774926039017/0001437749-26-039017-index.htm"
+  },
+  {
     "ticker": "MPB",
     "company_name": "MID PENN BANCORP INC",
     "insider_name": "Noone John E",
