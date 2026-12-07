@@ -14,6 +14,34 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "BHVN",
+    "company_name": "Biohaven Ltd.",
+    "insider_name": "Yetimoglu John",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 199827,
+    "price": 14.24,
+    "value": 2844897,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000005/0002150506-26-000005-index.htm"
+  },
+  {
+    "ticker": "OWLS",
+    "company_name": "OBOOK HOLDINGS INC.",
+    "insider_name": "Wang Chun Kai",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 6072,
+    "price": 2.04,
+    "value": 12406,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2109337/000210933726000024/0002109337-26-000024-index.htm"
+  },
+  {
     "ticker": "YSG",
     "company_name": "Yatsen Holding Ltd",
     "insider_name": "Yang Donghao",
@@ -96,6 +124,20 @@
     "price": 33.53,
     "value": 33530,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2148306/000162828026077496/0001628280-26-077496-index.htm"
+  },
+  {
+    "ticker": "BBCI",
+    "company_name": "Bradbury Capital Inc.",
+    "insider_name": "Loo See Yuen",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 24489,
+    "price": 3.74,
+    "value": 91589,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055501/0001493152-26-055501-index.htm"
   },
   {
     "ticker": "YSG",
@@ -544,6 +586,20 @@
     "price": 2.74,
     "value": 165000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007386/0001477932-26-007386-index.htm"
+  },
+  {
+    "ticker": "BBCI",
+    "company_name": "Bradbury Capital Inc.",
+    "insider_name": "Loo See Yuen",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-02",
+    "filing_date": "2026-12-07",
+    "shares": 45000,
+    "price": 3.45,
+    "value": 155250,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055501/0001493152-26-055501-index.htm"
   },
   {
     "ticker": "CIRC",
