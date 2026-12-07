@@ -14,6 +14,34 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "TMS",
+    "company_name": "Teamshares Inc",
+    "insider_name": "Brown Michael Ashby Sutherland",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 23428,
+    "price": 4.26,
+    "value": 99803,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2134354/000162828026077551/0001628280-26-077551-index.htm"
+  },
+  {
+    "ticker": "LUMN",
+    "company_name": "Lumen Technologies, Inc.",
+    "insider_name": "Fowler James",
+    "insider_title": "EVP, Chief Tech & Product Off.",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 25773.195,
+    "price": 3.88,
+    "value": 99972,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1987925/000001892626000082/0000018926-26-000082-index.htm"
+  },
+  {
     "ticker": "GRAB",
     "company_name": "Grab Holdings Ltd",
     "insider_name": "Tishman Steven",
@@ -138,6 +166,48 @@
     "price": 33.53,
     "value": 33530,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2148306/000162828026077496/0001628280-26-077496-index.htm"
+  },
+  {
+    "ticker": "TMS",
+    "company_name": "Teamshares Inc",
+    "insider_name": "Brown Michael Ashby Sutherland",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 26572,
+    "price": 3.57,
+    "value": 94862,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2134354/000162828026077551/0001628280-26-077551-index.htm"
+  },
+  {
+    "ticker": "PED",
+    "company_name": "PEDEVCO CORP",
+    "insider_name": "Dukes Reagan Tuck",
+    "insider_title": "COO, Interim CEO and President",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 2000,
+    "price": 9.5,
+    "value": 19000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2093485/000165495426010388/0001654954-26-010388-index.htm"
+  },
+  {
+    "ticker": "ONEW",
+    "company_name": "OneWater Marine Inc.",
+    "insider_name": "Singleton Philip Austin Jr.",
+    "insider_title": "Executive Chairman",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 7230,
+    "price": 8.46,
+    "value": 61166,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1887311/000177292126000061/0001772921-26-000061-index.htm"
   },
   {
     "ticker": "NTRP",
