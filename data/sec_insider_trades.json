@@ -14,6 +14,34 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "API",
+    "company_name": "Agora, Inc.",
+    "insider_name": "Zhao Bin",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-07",
+    "shares": 37741,
+    "price": 3.32,
+    "value": 125357,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526489991/0001193125-26-489991-index.htm"
+  },
+  {
+    "ticker": "GLXY",
+    "company_name": "Galaxy Digital Inc.",
+    "insider_name": "Novogratz Michael",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-07",
+    "shares": 202000,
+    "price": 9.92,
+    "value": 2003840,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1912562/000138061526000022/0001380615-26-000022-index.htm"
+  },
+  {
     "ticker": "GAM",
     "company_name": "GENERAL AMERICAN INVESTORS CO INC",
     "insider_name": "Stark Eugene S",
@@ -110,6 +138,34 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "AMPX",
+    "company_name": "Amprius Technologies, Inc.",
+    "insider_name": "Dixon Donald R",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 50000,
+    "price": 7.48,
+    "value": 373995,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1899287/000104543426000011/0001045434-26-000011-index.htm"
+  },
+  {
+    "ticker": "API",
+    "company_name": "Agora, Inc.",
+    "insider_name": "Zhao Bin",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 39673,
+    "price": 3.36,
+    "value": 133258,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526489991/0001193125-26-489991-index.htm"
   },
   {
     "ticker": "GRX",
