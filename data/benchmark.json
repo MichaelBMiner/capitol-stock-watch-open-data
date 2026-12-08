@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08 16:00:48 UTC",
+    "last_updated": "2026-12-08 17:00:48 UTC",
     "source": "Refinitiv / NYSE / Cboe Live Market Feed via Subversive Capital & SPDR",
     "tickers": {
       "democrats": "NANC",
@@ -8,9 +8,9 @@
       "market_baseline": "SPY"
     },
     "current_prices": {
-      "nanc": 47.29,
-      "gop": 39.93,
-      "spy": 719.85
+      "nanc": 47.26,
+      "gop": 39.88,
+      "spy": 722.37
     }
   },
   "periods": {
@@ -18,20 +18,20 @@
       "label": "Year-to-Date (2026)",
       "nanc": {
         "returnPct": 5.7,
-        "alpha": 0.8,
+        "alpha": 0.4,
         "status": "outperforming"
       },
       "spy": {
-        "returnPct": 4.9,
+        "returnPct": 5.3,
         "alpha": 0,
         "status": "benchmark"
       },
       "cruz": {
-        "returnPct": 3.0,
-        "alpha": -1.9,
+        "returnPct": 2.9,
+        "alpha": -2.4,
         "status": "lagging"
       },
-      "summary": "Year-to-date, Democratic stock picks have generated +5.7% (+0.8% alpha vs S&P 500 at +4.9%), led by semiconductor resilience, while Republican picks returned +3.0% (-1.9% vs SPY).",
+      "summary": "Year-to-date, Democratic stock picks have generated +5.7% (+0.4% alpha vs S&P 500 at +5.3%), led by semiconductor resilience, while Republican picks returned +2.9% (-2.4% vs SPY).",
       "chartPoints": [
         {
           "month": "Feb",
@@ -72,8 +72,8 @@
         {
           "month": "Now",
           "nanc": 105.7,
-          "spy": 104.9,
-          "cruz": 103.0
+          "spy": 105.3,
+          "cruz": 102.9
         }
       ]
     },
@@ -81,20 +81,20 @@
       "label": "Past 1 Year",
       "nanc": {
         "returnPct": 3.2,
-        "alpha": -0.8,
+        "alpha": -1.2,
         "status": "lagging"
       },
       "spy": {
-        "returnPct": 4.0,
+        "returnPct": 4.4,
         "alpha": 0,
         "status": "benchmark"
       },
       "cruz": {
-        "returnPct": 4.5,
-        "alpha": 0.5,
+        "returnPct": 4.4,
+        "alpha": 0.0,
         "status": "outperforming"
       },
-      "summary": "Over the trailing 12 months, the S&P 500 returned +4.0%, while Democratic disclosures returned +3.2% (-0.8% vs SPY). Republican disclosures returned +4.5% (+0.5% vs SPY), buoyed by energy dividends and aerospace contractors.",
+      "summary": "Over the trailing 12 months, the S&P 500 returned +4.4%, while Democratic disclosures returned +3.2% (-1.2% vs SPY). Republican disclosures returned +4.4% (+0.0% vs SPY), buoyed by energy dividends and aerospace contractors.",
       "chartPoints": [
         {
           "month": "Jan",
@@ -135,29 +135,29 @@
         {
           "month": "Now",
           "nanc": 103.2,
-          "spy": 104.0,
-          "cruz": 104.5
+          "spy": 104.4,
+          "cruz": 104.4
         }
       ]
     },
     "6m": {
       "label": "Past 6 Months",
       "nanc": {
-        "returnPct": -5.0,
-        "alpha": -1.4,
+        "returnPct": -5.1,
+        "alpha": -1.8,
         "status": "lagging"
       },
       "spy": {
-        "returnPct": -3.6,
+        "returnPct": -3.3,
         "alpha": 0,
         "status": "benchmark"
       },
       "cruz": {
-        "returnPct": -8.3,
-        "alpha": -4.7,
+        "returnPct": -8.5,
+        "alpha": -5.2,
         "status": "lagging"
       },
-      "summary": "Over the past 6 months, Democratic disclosures gained +-5.0% (-1.4% vs S&P 500 at +-3.6%), while Republican picks returned +-8.3% (-4.7% vs SPY).",
+      "summary": "Over the past 6 months, Democratic disclosures gained +-5.1% (-1.8% vs S&P 500 at +-3.3%), while Republican picks returned +-8.5% (-5.2% vs SPY).",
       "chartPoints": [
         {
           "month": "Jul",
@@ -197,30 +197,30 @@
         },
         {
           "month": "Now",
-          "nanc": 95.0,
-          "spy": 96.4,
-          "cruz": 91.7
+          "nanc": 94.9,
+          "spy": 96.7,
+          "cruz": 91.5
         }
       ]
     },
     "all": {
       "label": "Since Inception (Feb 2023 - Present)",
       "nanc": {
-        "returnPct": 86.5,
-        "alpha": 14.2,
+        "returnPct": 86.4,
+        "alpha": 13.5,
         "status": "outperforming"
       },
       "spy": {
-        "returnPct": 72.3,
+        "returnPct": 72.9,
         "alpha": 0,
         "status": "benchmark"
       },
       "cruz": {
-        "returnPct": 63.6,
-        "alpha": -8.7,
+        "returnPct": 63.4,
+        "alpha": -9.5,
         "status": "lagging"
       },
-      "summary": "Since the congressional ETFs launched in February 2023, $NANC has returned +86.5%, delivering +14.2% cumulative alpha over the S&P 500 (+72.3%), while Republican picks gained +63.6%.",
+      "summary": "Since the congressional ETFs launched in February 2023, $NANC has returned +86.4%, delivering +13.5% cumulative alpha over the S&P 500 (+72.9%), while Republican picks gained +63.4%.",
       "chartPoints": [
         {
           "month": "Mar 23",
@@ -272,15 +272,15 @@
         },
         {
           "month": "Dec 26",
-          "nanc": 186.5,
-          "spy": 172.3,
-          "cruz": 163.6
+          "nanc": 186.4,
+          "spy": 172.9,
+          "cruz": 163.4
         },
         {
           "month": "Now",
-          "nanc": 186.5,
-          "spy": 172.3,
-          "cruz": 163.6
+          "nanc": 186.4,
+          "spy": 172.9,
+          "cruz": 163.4
         }
       ]
     }
