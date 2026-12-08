@@ -14,6 +14,62 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "BHVN",
+    "company_name": "Biohaven Ltd.",
+    "insider_name": "Yetimoglu John",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 300173,
+    "price": 14.91,
+    "value": 4475189,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000007/0002150506-26-000007-index.htm"
+  },
+  {
+    "ticker": "MX",
+    "company_name": "MAGNACHIP SEMICONDUCTOR Corp",
+    "insider_name": "Lee Chae",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 10000,
+    "price": 2.24,
+    "value": 22361,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1548322/000119312526490214/0001193125-26-490214-index.htm"
+  },
+  {
+    "ticker": "BZUN",
+    "company_name": "Baozun Inc.",
+    "insider_name": "Qiu Wenbin",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 6650,
+    "price": 2.98,
+    "value": 19817,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1975717/000110465926135391/0001104659-26-135391-index.htm"
+  },
+  {
+    "ticker": "NTHI",
+    "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+    "insider_name": "Heshmatpour Amir F",
+    "insider_title": "CEO, President",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 34280,
+    "price": 2.3,
+    "value": 78878,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1979414/000121390026127428/0001213900-26-127428-index.htm"
+  },
+  {
     "ticker": "FSBC",
     "company_name": "FIVE STAR BANCORP",
     "insider_name": "Perry-smith Robert Truxtun",
@@ -166,6 +222,20 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "BZUN",
+    "company_name": "Baozun Inc.",
+    "insider_name": "Qiu Wenbin",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 6650,
+    "price": 2.96,
+    "value": 19684,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1975717/000110465926135391/0001104659-26-135391-index.htm"
   },
   {
     "ticker": "ABTC",
