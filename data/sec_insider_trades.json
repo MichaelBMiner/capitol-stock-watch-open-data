@@ -14,6 +14,34 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "VANI",
+    "company_name": "Vivani Medical, Inc.",
+    "insider_name": "Williams Gregg",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 90532,
+    "price": 1.34,
+    "value": 121313,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002351/0001753926-26-002351-index.htm"
+  },
+  {
+    "ticker": "ATNM",
+    "company_name": "Actinium Pharmaceuticals, Inc.",
+    "insider_name": "David Matthew T",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 22000,
+    "price": 0.95,
+    "value": 20900,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1811612/000121390026127454/0001213900-26-127454-index.htm"
+  },
+  {
     "ticker": "BHVN",
     "company_name": "Biohaven Ltd.",
     "insider_name": "Yetimoglu John",
@@ -222,6 +250,48 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "VANI",
+    "company_name": "Vivani Medical, Inc.",
+    "insider_name": "Williams Gregg",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 9151,
+    "price": 1.27,
+    "value": 11622,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002351/0001753926-26-002351-index.htm"
+  },
+  {
+    "ticker": "ATNM",
+    "company_name": "Actinium Pharmaceuticals, Inc.",
+    "insider_name": "David Matthew T",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 28000,
+    "price": 0.99,
+    "value": 27720,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1811612/000121390026127454/0001213900-26-127454-index.htm"
+  },
+  {
+    "ticker": "CRGO",
+    "company_name": "Freightos Ltd",
+    "insider_name": "Lange Udo",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 80000,
+    "price": 0.62,
+    "value": 49600,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2125168/000110465926135413/0001104659-26-135413-index.htm"
   },
   {
     "ticker": "BZUN",
