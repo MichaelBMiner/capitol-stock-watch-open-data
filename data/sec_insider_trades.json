@@ -28,6 +28,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
   },
   {
+    "ticker": "AUGO",
+    "company_name": "Aura Minerals Inc.",
+    "insider_name": "Sousa Mauad Bruno",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 50000,
+    "price": 70.57,
+    "value": 3528500,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000060/0002117905-26-000060-index.htm"
+  },
+  {
     "ticker": "ESE",
     "company_name": "ESCO TECHNOLOGIES INC",
     "insider_name": "Abson Jeremy",
