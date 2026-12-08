@@ -308,6 +308,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
   },
   {
+    "ticker": "CVBF",
+    "company_name": "CVB FINANCIAL CORP",
+    "insider_name": "Borba George A Jr",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 24224,
+    "price": 20.63,
+    "value": 499804,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1562449/000035464726000126/0000354647-26-000126-index.htm"
+  },
+  {
     "ticker": "VANI",
     "company_name": "Vivani Medical, Inc.",
     "insider_name": "Williams Gregg",
@@ -19080,6 +19094,34 @@
     "price": 4.01,
     "value": 600900,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1191219/000119312526470253/0001193125-26-470253-index.htm"
+  },
+  {
+    "ticker": "CNOB",
+    "company_name": "ConnectOne Bancorp, Inc.",
+    "insider_name": "Boswell Stephen T.",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-11-05",
+    "filing_date": "2026-12-08",
+    "shares": 4200,
+    "price": 33.32,
+    "value": 139944,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1568224/000161996426000039/0001619964-26-000039-index.htm"
+  },
+  {
+    "ticker": "CNOB",
+    "company_name": "ConnectOne Bancorp, Inc.",
+    "insider_name": "Boswell Stephen T.",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-11-05",
+    "filing_date": "2026-12-08",
+    "shares": 2300,
+    "price": 33.33,
+    "value": 76659,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1568224/000161996426000039/0001619964-26-000039-index.htm"
   },
   {
     "ticker": "CVSI",
