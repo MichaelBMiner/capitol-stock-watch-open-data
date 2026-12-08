@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "CWBC",
+    "company_name": "Community West Bancshares",
+    "insider_name": "Bartlein Robert",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-08",
+    "shares": 2000,
+    "price": 23.04,
+    "value": 46070,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026077908/0001628280-26-077908-index.htm"
+  },
+  {
     "ticker": "COSM",
     "company_name": "Cosmos Health Inc.",
     "insider_name": "Siokas Grigorios",
@@ -26,6 +40,20 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "BMN",
+    "company_name": "BlackRock 2037 Municipal Target Term Trust",
+    "insider_name": "Bank Of America Corp /de/",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 1000,
+    "price": 22.17,
+    "value": 22173,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1832871/000007085826000625/0000070858-26-000625-index.htm"
   },
   {
     "ticker": "AUGO",
