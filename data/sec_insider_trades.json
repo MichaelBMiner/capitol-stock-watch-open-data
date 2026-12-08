@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "GAM",
+    "company_name": "GENERAL AMERICAN INVESTORS CO INC",
+    "insider_name": "Stark Eugene S",
+    "insider_title": "VP Administration",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-07",
+    "shares": 10000,
+    "price": 21.65,
+    "value": 216500,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1315319/000004041726000059/0000040417-26-000059-index.htm"
+  },
+  {
     "ticker": "OFIX",
     "company_name": "Orthofix Medical Inc.",
     "insider_name": "Juniper Investment Company, Llc",
@@ -96,6 +110,62 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "GRX",
+    "company_name": "Gabelli Healthcare & WellnessRx Trust",
+    "insider_name": "Saba Capital Management, L.p.",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 1162,
+    "price": 10.4,
+    "value": 12085,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000517/0001510281-26-000517-index.htm"
+  },
+  {
+    "ticker": "ECF",
+    "company_name": "ELLSWORTH GROWTH & INCOME FUND LTD",
+    "insider_name": "Saba Capital Management, L.p.",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 19732,
+    "price": 10.53,
+    "value": 207778,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000516/0001510281-26-000516-index.htm"
+  },
+  {
+    "ticker": "MXF",
+    "company_name": "MEXICO FUND INC",
+    "insider_name": "Saba Capital Management, L.p.",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 12295,
+    "price": 20.57,
+    "value": 252908,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000515/0001510281-26-000515-index.htm"
+  },
+  {
+    "ticker": "HFRO",
+    "company_name": "HIGHLAND OPPORTUNITIES & INCOME FUND",
+    "insider_name": "Saba Capital Management, L.p.",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-07",
+    "shares": 6287,
+    "price": 5.32,
+    "value": 33447,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1710680/000151028126000514/0001510281-26-000514-index.htm"
   },
   {
     "ticker": "CFND",
@@ -614,6 +684,34 @@
     "price": 33.53,
     "value": 33530,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2148306/000162828026077496/0001628280-26-077496-index.htm"
+  },
+  {
+    "ticker": "BH",
+    "company_name": "Biglari Holdings Inc.",
+    "insider_name": "Biglari, Sardar",
+    "insider_title": "Chairman and CEO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 40,
+    "price": 369.99,
+    "value": 14800,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003323/0000921895-26-003323-index.htm"
+  },
+  {
+    "ticker": "BH",
+    "company_name": "Biglari Holdings Inc.",
+    "insider_name": "Biglari, Sardar",
+    "insider_title": "Chairman and CEO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-07",
+    "shares": 363,
+    "price": 1839.86,
+    "value": 667869,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003323/0000921895-26-003323-index.htm"
   },
   {
     "ticker": "OFIX",
