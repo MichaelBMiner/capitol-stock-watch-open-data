@@ -14,6 +14,34 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "VTIX",
+    "company_name": "Virtuix Holdings Inc.",
+    "insider_name": "Goetgeluk Jan Roger",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-08",
+    "shares": 40000,
+    "price": 0.38,
+    "value": 15132,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2105204/000121390026127782/0001213900-26-127782-index.htm"
+  },
+  {
+    "ticker": "ARKR",
+    "company_name": "ARK RESTAURANTS CORP",
+    "insider_name": "Satterfield Thomas A Jr",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-08",
+    "shares": 25398,
+    "price": 4.96,
+    "value": 125974,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1132317/000110465926135655/0001104659-26-135655-index.htm"
+  },
+  {
     "ticker": "SAMG",
     "company_name": "Silvercrest Asset Management Group Inc.",
     "insider_name": "Equinox Partners Investment Management Llc",
@@ -124,6 +152,34 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "TMS",
+    "company_name": "Teamshares Inc",
+    "insider_name": "Shiiba Kevin Rikio",
+    "insider_title": "Chief Technology Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 26403,
+    "price": 4.23,
+    "value": 111685,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2134151/000162828026077984/0001628280-26-077984-index.htm"
+  },
+  {
+    "ticker": "ARKR",
+    "company_name": "ARK RESTAURANTS CORP",
+    "insider_name": "Satterfield Thomas A Jr",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 15906,
+    "price": 4.72,
+    "value": 75076,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1132317/000110465926135655/0001104659-26-135655-index.htm"
   },
   {
     "ticker": "KYNB",
@@ -614,6 +670,48 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "GRCE",
+    "company_name": "Grace Therapeutics, Inc.",
+    "insider_name": "Opaleye Management Inc.",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 64899,
+    "price": 1.98,
+    "value": 128383,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1595855/000149315226055912/0001493152-26-055912-index.htm"
+  },
+  {
+    "ticker": "TMS",
+    "company_name": "Teamshares Inc",
+    "insider_name": "Shiiba Kevin Rikio",
+    "insider_title": "Chief Technology Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 5031,
+    "price": 4.23,
+    "value": 21281,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2134151/000162828026077984/0001628280-26-077984-index.htm"
+  },
+  {
+    "ticker": "ARKR",
+    "company_name": "ARK RESTAURANTS CORP",
+    "insider_name": "Satterfield Thomas A Jr",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 29571,
+    "price": 4.18,
+    "value": 123607,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1132317/000110465926135655/0001104659-26-135655-index.htm"
   },
   {
     "ticker": "XBP",
