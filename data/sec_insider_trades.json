@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "EQBK",
+    "company_name": "EQUITY BANCSHARES INC",
+    "insider_name": "Sems Richard M",
+    "insider_title": "Chief Executive Officer, Bank",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-09",
+    "shares": 570,
+    "price": 43.66,
+    "value": 24886,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1976329/000197632926000006/0001976329-26-000006-index.htm"
+  },
+  {
     "ticker": "SBLK",
     "company_name": "Star Bulk Carriers Corp.",
     "insider_name": "Zagari Raffaele",
@@ -87,6 +102,36 @@
     "price": 2.42,
     "value": 124001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm"
+  },
+  {
+    "ticker": "CWGL",
+    "company_name": "Crimson Wine Group, Ltd",
+    "insider_name": "Steinberg Joseph S",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 12500,
+    "price": 3.68,
+    "value": 46000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026078095/0001628280-26-078095-index.htm"
+  },
+  {
+    "ticker": "CWGL",
+    "company_name": "Crimson Wine Group, Ltd",
+    "insider_name": "Cumming John D.",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 12500,
+    "price": 3.68,
+    "value": 46000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1568794/000162828026078094/0001628280-26-078094-index.htm"
   },
   {
     "ticker": "GRNT",
