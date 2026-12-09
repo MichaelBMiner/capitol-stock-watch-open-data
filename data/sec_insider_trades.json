@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "SBLK",
+    "company_name": "Star Bulk Carriers Corp.",
+    "insider_name": "Zagari Raffaele",
+    "insider_title": "Director",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-09",
+    "shares": 10000,
+    "price": 28.74,
+    "value": 287400,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2005037/000200503726000018/0002005037-26-000018-index.htm"
+  },
+  {
+    "ticker": "WSBK",
+    "company_name": "Winchester Bancorp, Inc./MD/",
+    "insider_name": "Snow John Ingalls III",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-09",
+    "shares": 940,
+    "price": 14.51,
+    "value": 13639,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2066224/000119312526491874/0001193125-26-491874-index.htm"
+  },
+  {
     "ticker": "BULL",
     "company_name": "Webull Corp",
     "insider_name": "Wang Anquan",
@@ -57,6 +87,36 @@
     "price": 2.42,
     "value": 124001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm"
+  },
+  {
+    "ticker": "GRNT",
+    "company_name": "Granite Ridge Resources, Inc.",
+    "insider_name": "Mccartney John",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 2000,
+    "price": 5.33,
+    "value": 10660,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026078091/0001628280-26-078091-index.htm"
+  },
+  {
+    "ticker": "WSBK",
+    "company_name": "Winchester Bancorp, Inc./MD/",
+    "insider_name": "Snow John Ingalls III",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 940,
+    "price": 14.28,
+    "value": 13423,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2066224/000119312526491874/0001193125-26-491874-index.htm"
   },
   {
     "ticker": "BLBD",
@@ -688,6 +748,21 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "WSBK",
+    "company_name": "Winchester Bancorp, Inc./MD/",
+    "insider_name": "Snow John Ingalls III",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-09",
+    "shares": 940,
+    "price": 13.92,
+    "value": 13085,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2066224/000119312526491874/0001193125-26-491874-index.htm"
   },
   {
     "ticker": "CTRN",
