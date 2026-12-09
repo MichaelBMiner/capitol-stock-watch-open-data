@@ -14,6 +14,34 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "FSBC",
+    "company_name": "FIVE STAR BANCORP",
+    "insider_name": "Perry-smith Robert Truxtun",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-08",
+    "shares": 5000,
+    "price": 39.49,
+    "value": 197450,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1857888/000162828026078012/0001628280-26-078012-index.htm"
+  },
+  {
+    "ticker": "LEE",
+    "company_name": "LEE ENTERPRISES, Inc",
+    "insider_name": "Hoffmann David Henry",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-08",
+    "shares": 11536,
+    "price": 7.33,
+    "value": 84559,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000079/0001183010-26-000079-index.htm"
+  },
+  {
     "ticker": "ECF",
     "company_name": "ELLSWORTH GROWTH & INCOME FUND LTD",
     "insider_name": "Saba Capital Management, L.p.",
@@ -166,6 +194,20 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "LEE",
+    "company_name": "LEE ENTERPRISES, Inc",
+    "insider_name": "Hoffmann David Henry",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-08",
+    "shares": 11536,
+    "price": 7.34,
+    "value": 84674,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000079/0001183010-26-000079-index.htm"
   },
   {
     "ticker": "LEO",
@@ -726,6 +768,20 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "LEE",
+    "company_name": "LEE ENTERPRISES, Inc",
+    "insider_name": "Hoffmann David Henry",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 10029,
+    "price": 7.7,
+    "value": 77223,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000079/0001183010-26-000079-index.htm"
   },
   {
     "ticker": "NTB",
@@ -1650,6 +1706,20 @@
     "price": 33.53,
     "value": 33530,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2148306/000162828026077496/0001628280-26-077496-index.htm"
+  },
+  {
+    "ticker": "CMI",
+    "company_name": "CUMMINS INC",
+    "insider_name": "Fetch Bonnie J",
+    "insider_title": "EVP & President - Operations",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-03",
+    "filing_date": "2026-12-08",
+    "shares": 36.095,
+    "price": 456.01,
+    "value": 16460,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1908640/000122520826009524/0001225208-26-009524-index.htm"
   },
   {
     "ticker": "ABTC",
