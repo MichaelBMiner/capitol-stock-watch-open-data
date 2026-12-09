@@ -2186,11 +2186,11 @@
       "ret_1y": -23.9806320479747,
       "window_advantage": {
         "hidden_gain_pct": 4.28,
-        "public_gain_pct": -3.0,
-        "total_gain_pct": 1.42,
+        "public_gain_pct": 0.6,
+        "total_gain_pct": 4.86,
         "p_trade": 53.71,
         "p_file": 51.41,
-        "p_current": 52.95,
+        "p_current": 51.1,
         "lag_days": 49,
         "verdict": "dump_avoided"
       }
@@ -3503,11 +3503,11 @@
       "ret_1y": -4.917215002004574,
       "window_advantage": {
         "hidden_gain_pct": 6.46,
-        "public_gain_pct": 1.33,
-        "total_gain_pct": 7.7,
+        "public_gain_pct": -0.19,
+        "total_gain_pct": 6.28,
         "p_trade": 704.87,
         "p_file": 659.36,
-        "p_current": 650.6,
+        "p_current": 660.62,
         "lag_days": 98,
         "verdict": "dump_avoided"
       }
@@ -3581,11 +3581,11 @@
       "ret_1y": 71.40712950922668,
       "window_advantage": {
         "hidden_gain_pct": 13.7,
-        "public_gain_pct": -70.24,
-        "total_gain_pct": -46.91,
+        "public_gain_pct": -67.89,
+        "total_gain_pct": -44.88,
         "p_trade": 193.3,
         "p_file": 166.81,
-        "p_current": 283.98,
+        "p_current": 280.06,
         "lag_days": 98,
         "verdict": "dump_avoided"
       }
@@ -4466,11 +4466,11 @@
       "ret_1y": -62.93761086098705,
       "window_advantage": {
         "hidden_gain_pct": 26.7,
-        "public_gain_pct": 40.69,
-        "total_gain_pct": 56.53,
+        "public_gain_pct": 37.95,
+        "total_gain_pct": 54.52,
         "p_trade": 306.78,
         "p_file": 224.88,
-        "p_current": 133.37,
+        "p_current": 139.53,
         "lag_days": 103,
         "verdict": "dump_avoided"
       }
@@ -4544,11 +4544,11 @@
       "ret_1y": -62.93761086098705,
       "window_advantage": {
         "hidden_gain_pct": 26.7,
-        "public_gain_pct": 40.69,
-        "total_gain_pct": 56.53,
+        "public_gain_pct": 37.95,
+        "total_gain_pct": 54.52,
         "p_trade": 306.78,
         "p_file": 224.88,
-        "p_current": 133.37,
+        "p_current": 139.53,
         "lag_days": 103,
         "verdict": "dump_avoided"
       }
