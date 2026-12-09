@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "BZUN",
+    "company_name": "Baozun Inc.",
+    "insider_name": "Wu Junhua",
+    "insider_title": "Chief Strategy Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 10000,
+    "price": 3.21,
+    "value": 32100,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1964084/000110465926135737/0001104659-26-135737-index.htm"
+  },
+  {
     "ticker": "FSBC",
     "company_name": "FIVE STAR BANCORP",
     "insider_name": "Perry-smith Robert Truxtun",
@@ -194,6 +208,34 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "BZUN",
+    "company_name": "Baozun Inc.",
+    "insider_name": "Wu Junhua",
+    "insider_title": "Chief Strategy Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-09",
+    "shares": 10000,
+    "price": 3.03,
+    "value": 30300,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1964084/000110465926135737/0001104659-26-135737-index.htm"
+  },
+  {
+    "ticker": "BBCI",
+    "company_name": "Bradbury Capital Inc.",
+    "insider_name": "Loo See Yuen",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-09",
+    "shares": 14000,
+    "price": 4.49,
+    "value": 62860,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055922/0001493152-26-055922-index.htm"
   },
   {
     "ticker": "LEE",
@@ -768,6 +810,20 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "BBCI",
+    "company_name": "Bradbury Capital Inc.",
+    "insider_name": "Loo See Yuen",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-09",
+    "shares": 21450,
+    "price": 4.05,
+    "value": 86873,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055922/0001493152-26-055922-index.htm"
   },
   {
     "ticker": "LEE",
