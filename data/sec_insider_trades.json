@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "BY",
+    "company_name": "BYLINE BANCORP, INC.",
+    "insider_name": "Stewart Pamela C",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-09",
+    "shares": 1835,
+    "price": 35.52,
+    "value": 65170,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1978033/000197803326000004/0001978033-26-000004-index.htm"
+  },
+  {
+    "ticker": "XBIT",
+    "company_name": "XBiotech Inc.",
+    "insider_name": "Kuendig Thomas Martin",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 12500,
+    "price": 2.18,
+    "value": 27259,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2088590/000119312526491640/0001193125-26-491640-index.htm"
+  },
+  {
     "ticker": "HAS",
     "company_name": "HASBRO, INC.",
     "insider_name": "Goetter Gina M",
@@ -598,6 +628,21 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "XBIT",
+    "company_name": "XBiotech Inc.",
+    "insider_name": "Kuendig Thomas Martin",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-09",
+    "shares": 12500,
+    "price": 2.21,
+    "value": 27651,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2088590/000119312526491640/0001193125-26-491640-index.htm"
   },
   {
     "ticker": "AFL",
