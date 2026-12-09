@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "BULL",
+    "company_name": "Webull Corp",
+    "insider_name": "Wang Anquan",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-09",
+    "shares": 200000,
+    "price": 3.89,
+    "value": 777500,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2061858/000206185826000009/0002061858-26-000009-index.htm"
+  },
+  {
     "ticker": "BY",
     "company_name": "BYLINE BANCORP, INC.",
     "insider_name": "Stewart Pamela C",
@@ -42,6 +57,21 @@
     "price": 2.42,
     "value": 124001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm"
+  },
+  {
+    "ticker": "BLBD",
+    "company_name": "Blue Bird Corp",
+    "insider_name": "Thau Daniel Mark",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 501,
+    "price": 42.64,
+    "value": 21363,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2047774/000204777426000009/0002047774-26-000009-index.htm"
   },
   {
     "ticker": "LKFN",
@@ -658,6 +688,21 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "CTRN",
+    "company_name": "Citi Trends Inc",
+    "insider_name": "Liu Chaoyang (charles)",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-09",
+    "shares": 1000,
+    "price": 36.2,
+    "value": 36200,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2027751/000110465926135857/0001104659-26-135857-index.htm"
   },
   {
     "ticker": "EBAY",
