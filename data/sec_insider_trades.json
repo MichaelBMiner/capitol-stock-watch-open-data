@@ -600,6 +600,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
   },
   {
+    "ticker": "AFL",
+    "company_name": "AFLAC INC",
+    "insider_name": "Japan Post Holdings Co., Ltd.",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": true,
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-09",
+    "shares": 11729,
+    "price": 125.15,
+    "value": 1467884,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1783464/000110465926135816/0001104659-26-135816-index.htm"
+  },
+  {
     "ticker": "DGICA",
     "company_name": "DONEGAL GROUP INC",
     "insider_name": "Donegal Mutual Insurance Co",
