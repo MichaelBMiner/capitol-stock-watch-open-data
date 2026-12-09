@@ -1,4 +1,8 @@
 filer_name,chamber,party,state,transaction_date,filing_date,disclosure_delay_days,is_late_filing,ticker,asset_name,security_type,transaction_type,amount_range,amount_min_usd,amount_max_usd,filing_url
+Daniel Goldman,house,D,NY,2026-11-16,2026-12-07,21,No,TBLA,Taboola.com Ltd. - Ordinary Shares,stock,Sale (Full),"$1,001 - $15,000",1001,15000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf
+Carol Devine Miller,house,R,WV,2026-11-02,2026-12-07,35,No,CVX,Chevron Corporation Common Stock,stock,Sale (partial),"$15,001 - $50,000",15001,50000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf
+Carol Devine Miller,house,R,WV,2026-11-02,2026-12-07,35,No,EOG,"EOG Resources, Inc. Common Stock",stock,Sale (partial),"$1,001 - $15,000",1001,15000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf
+Carol Devine Miller,house,R,WV,2026-11-02,2026-12-07,35,No,SPGI,S&P Global Inc. Common Stock,stock,Purchase,"$15,001 - $50,000",15001,50000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf
 Mike Kelly,house,R,PA,2026-11-18,2026-12-04,16,No,,Massachusetts St Ser Go 5% due 12/1/33,stock,Purchase,"$50,001 - $100,000",50001,100000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf
 Lloyd Doggett,house,D,TX,2026-11-16,2026-12-04,18,No,PG,Procter & Gamble Company,stock,Purchase,"$1,001 - $15,000",1001,15000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf
 Mike Kelly,house,R,PA,2026-11-12,2026-12-04,22,No,MCD,McDonald's Corporation Common Stock,stock,Sale (Full),"$1,001 - $15,000",1001,15000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf

@@ -14,6 +14,20 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "ECF",
+    "company_name": "ELLSWORTH GROWTH & INCOME FUND LTD",
+    "insider_name": "Saba Capital Management, L.p.",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-08",
+    "shares": 19038,
+    "price": 10.43,
+    "value": 198566,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000519/0001510281-26-000519-index.htm"
+  },
+  {
     "ticker": "VTIX",
     "company_name": "Virtuix Holdings Inc.",
     "insider_name": "Goetgeluk Jan Roger",
@@ -670,6 +684,20 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "NTB",
+    "company_name": "Bank of N.T. Butterfield & Son Ltd",
+    "insider_name": "Lynch Mark T",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-08",
+    "shares": 2000,
+    "price": 52.5,
+    "value": 105000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000186/0001653242-26-000186-index.htm"
   },
   {
     "ticker": "GRCE",
