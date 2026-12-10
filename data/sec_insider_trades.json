@@ -824,6 +824,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm"
   },
   {
+    "ticker": "BY",
+    "company_name": "BYLINE BANCORP, INC.",
+    "insider_name": "Kent Steven P.",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-10",
+    "shares": 1000,
+    "price": 35,
+    "value": 35000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1780074/000178007426000002/0001780074-26-000002-index.htm"
+  },
+  {
     "ticker": "UTGN",
     "company_name": "UTG INC",
     "insider_name": "Correll Jesse T",
