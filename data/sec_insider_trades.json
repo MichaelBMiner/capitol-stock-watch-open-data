@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "BHRB",
+    "company_name": "Burke & Herbert Financial Services Corp.",
+    "insider_name": "Mclaughlin Shawn Patrick",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-10",
+    "shares": 1000,
+    "price": 67.5,
+    "value": 67500,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1964493/000196449326000014/0001964493-26-000014-index.htm"
+  },
+  {
     "ticker": "BFC",
     "company_name": "Bank First Corp",
     "insider_name": "Lemahieu Kevin M.",
@@ -72,6 +87,36 @@
     "price": 11.04,
     "value": 1104040,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm"
+  },
+  {
+    "ticker": "WAB",
+    "company_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+    "insider_name": "Schweitzer Pascal",
+    "insider_title": "President Transit",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-10",
+    "shares": 1333,
+    "price": 291.98,
+    "value": 389209,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1767838/000176783826000003/0001767838-26-000003-index.htm"
+  },
+  {
+    "ticker": "AUGO",
+    "company_name": "Aura Minerals Inc.",
+    "insider_name": "Sousa Mauad Bruno",
+    "insider_title": "Director",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-10",
+    "shares": 60000,
+    "price": 71.91,
+    "value": 4314840,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000062/0002117905-26-000062-index.htm"
   },
   {
     "ticker": "OIS",
@@ -822,6 +867,21 @@
     "price": 2.42,
     "value": 124001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm"
+  },
+  {
+    "ticker": "WAB",
+    "company_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+    "insider_name": "Schweitzer Pascal",
+    "insider_title": "President Transit",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-10",
+    "shares": 1333,
+    "price": 293.38,
+    "value": 391082,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1767838/000176783826000003/0001767838-26-000003-index.htm"
   },
   {
     "ticker": "CRVL",
