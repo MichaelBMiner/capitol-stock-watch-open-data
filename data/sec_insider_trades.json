@@ -509,6 +509,51 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm"
   },
   {
+    "ticker": "VENU",
+    "company_name": "Venu Holding Corp",
+    "insider_name": "Roth Jay W",
+    "insider_title": "CEO & Chairman",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 10000,
+    "price": 1.09,
+    "value": 10900,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1770501/000149315226056076/0001493152-26-056076-index.htm"
+  },
+  {
+    "ticker": "NXST",
+    "company_name": "NEXSTAR MEDIA GROUP, INC.",
+    "insider_name": "Russell Blake",
+    "insider_title": "EVP, Operations",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 2639,
+    "price": 221.1,
+    "value": 583491,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1418459/000119312526492373/0001193125-26-492373-index.htm"
+  },
+  {
+    "ticker": "QTRX",
+    "company_name": "Quanterix Corp",
+    "insider_name": "Flynn Karen",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-09",
+    "shares": 55098,
+    "price": 2.83,
+    "value": 155927,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1553599/000155359926000004/0001553599-26-000004-index.htm"
+  },
+  {
     "ticker": "ALMR",
     "company_name": "Alamar Biosciences, Inc.",
     "insider_name": "Naclerio Nicholas",
@@ -2323,6 +2368,21 @@
     "price": 3.06,
     "value": 135001,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm"
+  },
+  {
+    "ticker": "QTRX",
+    "company_name": "Quanterix Corp",
+    "insider_name": "Flynn Karen",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-07",
+    "filing_date": "2026-12-09",
+    "shares": 43323,
+    "price": 2.7,
+    "value": 116972,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1553599/000155359926000004/0001553599-26-000004-index.htm"
   },
   {
     "ticker": "ALMR",
@@ -5175,6 +5235,21 @@
     "price": 3.02,
     "value": 72000,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007435/0001477932-26-007435-index.htm"
+  },
+  {
+    "ticker": "CTRN",
+    "company_name": "Citi Trends Inc",
+    "insider_name": "Faw Benjamin Taylor",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-04",
+    "filing_date": "2026-12-09",
+    "shares": 5000,
+    "price": 37,
+    "value": 185000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2105018/000110465926136043/0001104659-26-136043-index.htm"
   },
   {
     "ticker": "CPRT",
