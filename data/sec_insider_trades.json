@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "OPLN",
+    "company_name": "OPENLANE, Inc.",
+    "insider_name": "Richer Tobin P",
+    "insider_title": "EVP Marketing & Communications",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-10",
+    "shares": 3459,
+    "price": 35.69,
+    "value": 123452,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2012179/000201217926000006/0002012179-26-000006-index.htm"
+  },
+  {
     "ticker": "SILC",
     "company_name": "SILICOM LTD.",
     "insider_name": "Eizenman Liron",
