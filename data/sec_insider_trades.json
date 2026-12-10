@@ -824,6 +824,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm"
   },
   {
+    "ticker": "CRVL",
+    "company_name": "CORVEL CORP",
+    "insider_name": "Scott Sarah A.",
+    "insider_title": "CEO and President",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-10",
+    "shares": 1800,
+    "price": 89.89,
+    "value": 161811,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2141901/000214190126000009/0002141901-26-000009-index.htm"
+  },
+  {
+    "ticker": "CRVL",
+    "company_name": "CORVEL CORP",
+    "insider_name": "Scott Sarah A.",
+    "insider_title": "CEO and President",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-08",
+    "filing_date": "2026-12-10",
+    "shares": 821,
+    "price": 89.89,
+    "value": 73804,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2141901/000214190126000009/0002141901-26-000009-index.htm"
+  },
+  {
     "ticker": "BY",
     "company_name": "BYLINE BANCORP, INC.",
     "insider_name": "Kent Steven P.",
