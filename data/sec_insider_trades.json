@@ -569,6 +569,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm"
   },
   {
+    "ticker": "MYE",
+    "company_name": "MYERS INDUSTRIES INC",
+    "insider_name": "Liebau Frederic Jack Jr",
+    "insider_title": "Director",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-11",
+    "shares": 10000,
+    "price": 26.94,
+    "value": 269389,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1424368/000119312526493901/0001193125-26-493901-index.htm"
+  },
+  {
     "ticker": "AGMB",
     "company_name": "AgomAb Therapeutics NV",
     "insider_name": "Epstein David R",
