@@ -42,11 +42,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": 0.02,
-        "public_gain_pct": 6.21,
-        "total_gain_pct": 6.23,
+        "public_gain_pct": 6.22,
+        "total_gain_pct": 6.24,
         "p_trade": 497.9,
         "p_file": 497.8,
-        "p_current": 466.9,
+        "p_current": 466.84,
         "lag_days": 26,
         "verdict": "dump_avoided"
       }
@@ -120,11 +120,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": -4.02,
-        "public_gain_pct": 3.13,
-        "total_gain_pct": -0.76,
+        "public_gain_pct": 3.14,
+        "total_gain_pct": -0.75,
         "p_trade": 125.9,
         "p_file": 130.96,
-        "p_current": 126.86,
+        "p_current": 126.85,
         "lag_days": 26,
         "verdict": "neutral"
       }
@@ -188,11 +188,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": 12.22,
-        "public_gain_pct": -1.57,
-        "total_gain_pct": 10.84,
+        "public_gain_pct": -1.61,
+        "total_gain_pct": 10.81,
         "p_trade": 31.83,
         "p_file": 27.94,
-        "p_current": 28.38,
+        "p_current": 28.39,
         "lag_days": 26,
         "verdict": "dump_avoided"
       }
@@ -305,11 +305,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": -6.64,
-        "public_gain_pct": 6.11,
+        "public_gain_pct": 6.1,
         "total_gain_pct": -0.13,
         "p_trade": 133.79,
         "p_file": 142.68,
-        "p_current": 133.96,
+        "p_current": 133.97,
         "lag_days": 26,
         "verdict": "dump_avoided"
       }
@@ -344,11 +344,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": -7.4,
-        "public_gain_pct": -0.35,
-        "total_gain_pct": -7.78,
+        "public_gain_pct": -0.34,
+        "total_gain_pct": -7.77,
         "p_trade": 160.59,
         "p_file": 172.47,
-        "p_current": 173.08,
+        "p_current": 173.06,
         "lag_days": 26,
         "verdict": "neutral"
       }
