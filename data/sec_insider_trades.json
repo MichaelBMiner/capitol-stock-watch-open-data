@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "SF",
+    "company_name": "STIFEL FINANCIAL CORP",
+    "insider_name": "Kruszewski Ronald J",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-11",
+    "shares": 16000,
+    "price": 62.5,
+    "value": 1000000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1203674/000119312526494199/0001193125-26-494199-index.htm"
+  },
+  {
+    "ticker": "UEC",
+    "company_name": "URANIUM ENERGY CORP",
+    "insider_name": "Man Josephine",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-11",
+    "shares": 10000,
+    "price": 5.2,
+    "value": 52000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2040485/000143774926039461/0001437749-26-039461-index.htm"
+  },
+  {
     "ticker": "ARTNA",
     "company_name": "ARTESIAN RESOURCES CORP",
     "insider_name": "Taylor Dian C",
@@ -57,6 +87,51 @@
     "price": 67.25,
     "value": 67250,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1964476/000196447626000006/0001964476-26-000006-index.htm"
+  },
+  {
+    "ticker": "ECF",
+    "company_name": "ELLSWORTH GROWTH & INCOME FUND LTD",
+    "insider_name": "Dinsmore James Andrew",
+    "insider_title": "President",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-11",
+    "shares": 1000,
+    "price": 10.25,
+    "value": 10250,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1476425/000147642526000005/0001476425-26-000005-index.htm"
+  },
+  {
+    "ticker": "LSCC",
+    "company_name": "LATTICE SEMICONDUCTOR CORP",
+    "insider_name": "Shaikh Erhaan",
+    "insider_title": "SVP, Sales",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-11",
+    "shares": 1500,
+    "price": 142.75,
+    "value": 214128,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2055582/000143774926039464/0001437749-26-039464-index.htm"
+  },
+  {
+    "ticker": "QCRH",
+    "company_name": "QCR HOLDINGS INC",
+    "insider_name": "Griesemer John F",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-11",
+    "shares": 1000,
+    "price": 89.95,
+    "value": 89950,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1436519/000090646526000069/0000906465-26-000069-index.htm"
   },
   {
     "ticker": "CMCL",
@@ -732,6 +807,21 @@
     "price": 11.04,
     "value": 1104040,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm"
+  },
+  {
+    "ticker": "QCRH",
+    "company_name": "QCR HOLDINGS INC",
+    "insider_name": "Griesemer John F",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-09",
+    "filing_date": "2026-12-11",
+    "shares": 900,
+    "price": 91.06,
+    "value": 81959,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1436519/000090646526000069/0000906465-26-000069-index.htm"
   },
   {
     "ticker": "XBIT",
@@ -30581,6 +30671,21 @@
     "price": 8.11,
     "value": 18245,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1970576/000117891326005303/0001178913-26-005303-index.htm"
+  },
+  {
+    "ticker": "ASYS",
+    "company_name": "AMTECH SYSTEMS INC",
+    "insider_name": "Shechter Guy",
+    "insider_title": "President & CEO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-08-24",
+    "filing_date": "2026-12-11",
+    "shares": 3450,
+    "price": 14.34,
+    "value": 49456,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2136935/000213693526000007/0002136935-26-000007-index.htm"
   },
   {
     "ticker": "ELTK",
