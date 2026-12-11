@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "ARTNA",
+    "company_name": "ARTESIAN RESOURCES CORP",
+    "insider_name": "Taylor Dian C",
+    "insider_title": "Director",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-11",
+    "shares": 2000,
+    "price": 31.76,
+    "value": 63520,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1208428/000086311026000126/0000863110-26-000126-index.htm"
+  },
+  {
+    "ticker": "UEC",
+    "company_name": "URANIUM ENERGY CORP",
+    "insider_name": "Adnani Amir",
+    "insider_title": "President and CEO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-11",
+    "shares": 25000,
+    "price": 5,
+    "value": 125000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1346101/000143774926039456/0001437749-26-039456-index.htm"
+  },
+  {
     "ticker": "BHRB",
     "company_name": "Burke & Herbert Financial Services Corp.",
     "insider_name": "Riojas Jose David",
@@ -27,6 +57,21 @@
     "price": 67.25,
     "value": 67250,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1964476/000196447626000006/0001964476-26-000006-index.htm"
+  },
+  {
+    "ticker": "CMCL",
+    "company_name": "Caledonia Mining Corp Plc",
+    "insider_name": "Ndlovu July",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-11",
+    "shares": 5500,
+    "price": 18.91,
+    "value": 104005,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2123122/000212312226000005/0002123122-26-000005-index.htm"
   },
   {
     "ticker": "XBIT",
@@ -22859,6 +22904,21 @@
     "price": 10.15,
     "value": 202980,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1251345/000125134526000002/0001251345-26-000002-index.htm"
+  },
+  {
+    "ticker": "ELWT",
+    "company_name": "Elauwit Connection, Inc.",
+    "insider_name": "Jones Taylor P.",
+    "insider_title": "President and CTO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-11-18",
+    "filing_date": "2026-12-11",
+    "shares": 3100,
+    "price": 3.24,
+    "value": 10038,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2086074/000208607426000003/0002086074-26-000003-index.htm"
   },
   {
     "ticker": "IEHC",

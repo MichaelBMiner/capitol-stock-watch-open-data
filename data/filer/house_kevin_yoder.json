@@ -48,11 +48,11 @@
       "ret_1y": 29.771984242691286,
       "window_advantage": {
         "hidden_gain_pct": 7.17,
-        "public_gain_pct": 91.31,
-        "total_gain_pct": 105.02,
+        "public_gain_pct": 89.85,
+        "total_gain_pct": 103.45,
         "p_trade": 15.35,
         "p_file": 16.45,
-        "p_current": 31.47,
+        "p_current": 31.23,
         "lag_days": 28,
         "verdict": "retail_runway"
       }
@@ -116,11 +116,11 @@
       "ret_1y": 19.481409402467552,
       "window_advantage": {
         "hidden_gain_pct": 10.39,
-        "public_gain_pct": 36.93,
-        "total_gain_pct": 51.16,
+        "public_gain_pct": 35.94,
+        "total_gain_pct": 50.07,
         "p_trade": 58.62,
         "p_file": 64.71,
-        "p_current": 88.61,
+        "p_current": 87.97,
         "lag_days": 28,
         "verdict": "retail_runway"
       }
@@ -155,11 +155,11 @@
       "ret_1y": -13.694128141065567,
       "window_advantage": {
         "hidden_gain_pct": 4.27,
-        "public_gain_pct": 524.61,
-        "total_gain_pct": 551.29,
+        "public_gain_pct": 517.08,
+        "total_gain_pct": 543.45,
         "p_trade": 45.64,
         "p_file": 47.59,
-        "p_current": 297.25,
+        "p_current": 293.67,
         "lag_days": 28,
         "verdict": "retail_runway"
       }
@@ -281,11 +281,11 @@
       "ret_1y": -53.05611064457302,
       "window_advantage": {
         "hidden_gain_pct": 5.36,
-        "public_gain_pct": -25.18,
-        "total_gain_pct": -21.17,
+        "public_gain_pct": -25.75,
+        "total_gain_pct": -21.77,
         "p_trade": 39.92,
         "p_file": 42.06,
-        "p_current": 31.47,
+        "p_current": 31.23,
         "lag_days": 18,
         "verdict": "front_loaded"
       }
@@ -320,11 +320,11 @@
       "ret_1y": -59.932167139930634,
       "window_advantage": {
         "hidden_gain_pct": 5.01,
-        "public_gain_pct": 61.22,
-        "total_gain_pct": 69.31,
+        "public_gain_pct": 59.88,
+        "total_gain_pct": 67.9,
         "p_trade": 41.28,
         "p_file": 43.35,
-        "p_current": 69.89,
+        "p_current": 69.31,
         "lag_days": 11,
         "verdict": "retail_runway"
       }
